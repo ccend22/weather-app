@@ -1,5 +1,21 @@
 // Sample weather data (UI only - no API calls)
 const sampleWeatherData = {
+  'tirane': {
+    city: 'Tirana',
+    temp: 18,
+    feelsLike: 17,
+    humidity: 68,
+    windSpeed: 10,
+    description: 'Partly Cloudy',
+    icon: '⛅',
+    forecast: [
+      { day: 'Tue', icon: '🌤️', temp: 19 },
+      { day: 'Wed', icon: '☀️', temp: 21 },
+      { day: 'Thu', icon: '⛅', temp: 17 },
+      { day: 'Fri', icon: '🌧️', temp: 15 },
+      { day: 'Sat', icon: '☁️', temp: 16 }
+    ]
+  },
   'new york': {
     city: 'New York',
     temp: 22,
@@ -76,7 +92,7 @@ function getCurrentDate() {
 // Update weather display
 function updateWeather(city) {
   const cityLower = city.toLowerCase();
-  const weather = sampleWeatherData[cityLower] || sampleWeatherData['new york'];
+  const weather = sampleWeatherData[cityLower] || sampleWeatherData['tirane'];
   
   document.getElementById('cityName').textContent = weather.city;
   document.getElementById('date').textContent = getCurrentDate();
@@ -125,5 +141,5 @@ document.getElementById('cityInput').addEventListener('keypress', (e) => {
 });
 
 // Initialize with default city
-updateWeather('new york');
+updateWeather('tirane');
 
