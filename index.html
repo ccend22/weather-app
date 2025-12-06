@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App - Endi Cikalleshi</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <div class="weather-card">
+      <div class="search-section">
+        <input type="text" id="cityInput" placeholder="Search for a city..." class="search-input">
+        <button id="searchBtn" class="search-btn">🔍</button>
+      </div>
+
+      <div class="weather-info" id="weatherInfo">
+        <div class="location">
+          <h1 id="cityName">New York</h1>
+          <p id="date">Monday, January 1, 2024</p>
+        </div>
+
+        <div class="temperature">
+          <div class="temp-main">
+            <span id="temp">22</span>
+            <span class="unit">°C</span>
+          </div>
+          <div class="weather-icon">☀️</div>
+        </div>
+
+        <div class="description">
+          <p id="weatherDesc">Sunny</p>
+        </div>
+
+        <div class="details">
+          <div class="detail-item">
+            <span class="detail-label">Feels Like</span>
+            <span class="detail-value" id="feelsLike">24°C</span>
+          </div>
+          <div class="detail-item">
+            <span class="detail-label">Humidity</span>
+            <span class="detail-value" id="humidity">65%</span>
+          </div>
+          <div class="detail-item">
+            <span class="detail-label">Wind Speed</span>
+            <span class="detail-value" id="windSpeed">12 km/h</span>
+          </div>
+        </div>
+
+        <div class="forecast">
+          <h3>5-Day Forecast</h3>
+          <div class="forecast-grid" id="forecastGrid">
+            <div class="forecast-item">
+              <p class="forecast-day">Tue</p>
+              <p class="forecast-icon">🌤️</p>
+              <p class="forecast-temp">20°C</p>
+            </div>
+            <div class="forecast-item">
+              <p class="forecast-day">Wed</p>
+              <p class="forecast-icon">⛅</p>
+              <p class="forecast-temp">18°C</p>
+            </div>
+            <div class="forecast-item">
+              <p class="forecast-day">Thu</p>
+              <p class="forecast-icon">🌧️</p>
+              <p class="forecast-temp">15°C</p>
+            </div>
+            <div class="forecast-item">
+              <p class="forecast-day">Fri</p>
+              <p class="forecast-icon">☀️</p>
+              <p class="forecast-temp">23°C</p>
+            </div>
+            <div class="forecast-item">
+              <p class="forecast-day">Sat</p>
+              <p class="forecast-icon">🌤️</p>
+              <p class="forecast-temp">21°C</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
